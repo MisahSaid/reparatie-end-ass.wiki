@@ -10,7 +10,7 @@ In het kort ja!
 In het kort wil ik een soortvan blog/app idee maken waarin je elke maand je doelen neer kan zetten. 
 
 ### Uit Mijn Hart
-De langere versie, voor als je graag wilt weten waarom dit voor mij een stukje persoonlijker is. Ik ben al best jong begonnen met ondernemen, ik heb een masterbrein voor start up ideeën. Maar onderweg heb ik veel geleerd en ben ik erachter gekomen dat voor mij ondernemen niet een zo zeer een product op de markt zetten zal zijn of een echt groot bedrijf. Maar vroeg hiermee bezig zijn betekent ook dat ik heel veel nadenk over de toekomst.
+De langere versie, voor als je graag wilt weten waarom dit voor mij een stukje persoonlijker is. Ik ben al best jong begonnen met ondernemen, ik heb een masterbrein voor start up ideeën. Maar onderweg heb ik veel geleerd en ben ik erachter gekomen dat voor mij ondernemen niet een zo zeer een product op de markt zetten zal zijn of een echt groot bedrijf. Maar vroeg hiermee bezig zijn betekent ook dat ik heel veel nadenk over de toekomst. Pinterest girlies on crack hihi
 
 En wanneer ik een doel heb met veel motivatie staat mij niks in de weg, maar zodra de movitie minder word. Dan stop ik, of ik presenteer niet zoals ik zou kunnen. 
 
