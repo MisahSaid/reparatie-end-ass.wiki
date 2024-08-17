@@ -29,3 +29,5 @@ Dat gezegd te hebben, mijn doel nu: 'werken naar 100% nomad worden, en leven zoa
 
 ### Short Cut - Wat gaan we zien?
 Maar met een vision board kun je niet tracken naar je vooruitgang, en blijft de visionboard op een punt maar een board met mooie plaatjes. Ik wil een plek waarin je elke maand je doelen kunt opschrijven, hoe je van plan bent om dit uit te voeren SMART (techniek). En na elke maand terug kan kijken wat je tegen heeft gehouden en wanneer dus motivatie verdwijnt, discipline overneemt. 
+
+![yay](https://i.pinimg.com/564x/85/04/7f/85047f44eeec2740bdea3c388805611d.jpg)
